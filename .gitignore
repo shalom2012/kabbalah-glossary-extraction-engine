@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Generated extraction outputs
+glossary_output/
+
+# Local credentials and browser authentication
+.env
+.env.*
+storage_state.json
+auth.json
+
+# Local development environment
+.idea/
+.venv/
