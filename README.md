@@ -1,5 +1,6 @@
 
 # Kabbalah Glossary Extraction Engine
+[![Python Automated Tests](https://github.com/shalom2012/kabbalah-glossary-extraction-engine/actions/workflows/python-tests.yml/badge.svg)](https://github.com/shalom2012/kabbalah-glossary-extraction-engine/actions/workflows/python-tests.yml)
 
 ## Project Overview
 
