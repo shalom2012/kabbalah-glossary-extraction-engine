@@ -1,0 +1,33 @@
+{
+  "scope": "Offline synthetic fixtures using V5 helper functions; not the live extraction main workflow.",
+  "fixture_count": 2,
+  "total_entries": 8,
+  "total_pdf_pages": 2,
+  "total_pdf_source_tags": 8,
+  "records": [
+    {
+      "fixture": 1,
+      "entries": 4,
+      "dom_hash_before": "c67d6f1984f613fa2ba09e900811004ccf9bdc21ac99794518ff61fb326a9aa3",
+      "dom_hash_after": "c67d6f1984f613fa2ba09e900811004ccf9bdc21ac99794518ff61fb326a9aa3",
+      "dom_hashes_match": true,
+      "pdf_pages": 1,
+      "retained_pages": 1,
+      "removed_empty_pages": [],
+      "retained_textless_pages": [],
+      "pdf_source_tags": 4
+    },
+    {
+      "fixture": 2,
+      "entries": 4,
+      "dom_hash_before": "c8b96a9880238dd4568832638957c6c718be13f5de09a44212171ed74a01dd14",
+      "dom_hash_after": "c8b96a9880238dd4568832638957c6c718be13f5de09a44212171ed74a01dd14",
+      "dom_hashes_match": true,
+      "pdf_pages": 1,
+      "retained_pages": 1,
+      "removed_empty_pages": [],
+      "retained_textless_pages": [],
+      "pdf_source_tags": 4
+    }
+  ]
+}
