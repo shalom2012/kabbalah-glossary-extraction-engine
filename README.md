@@ -90,8 +90,9 @@ The project follows a purpose-driven engineering approach:
 - Source-specific extraction logic.
 - Dependent on the current website structure.
 - DOM integrity verification does not establish complete word-for-word PDF fidelity.
-- Independent automated test suite planned.
-- Continuous integration pipeline planned.
+- Initial pytest test suite implemented; broader regression coverage required.
+- GitHub Actions CI implemented; release automation remains planned.
+- Full end-to-end browser testing remains planned.
 
 ## Responsible Use
 
@@ -163,12 +164,13 @@ to access and copy the source material.
 - [Automated Test Execution Report](docs/test-execution.md)
 - [Automated Test Suite](tests/test_glossary.py)
 - [Continuous Integration Workflow](.github/workflows/python-tests.yml)
+
 ## Future Development
 
 - Configurable extraction engine
-- Automated testing with pytest
+- Expand pytest regression test coverage
 - Synthetic test datasets
-- GitHub Actions CI/CD
+- Enhance CI and introduce release automation
 - Enhanced logging and monitoring
 - Modular solution architecture
 - Support for additional document sources
