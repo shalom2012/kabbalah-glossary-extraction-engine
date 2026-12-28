@@ -194,7 +194,7 @@ components using controlled synthetic content.
 
 ## Development Methodology
 
-The project was developed using an AI-assisted
+The project was developed using
 engineering workflow involving requirements analysis,
 solution design, implementation, practical execution,
 troubleshooting, iterative refinement and verification.
