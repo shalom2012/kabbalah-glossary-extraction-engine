@@ -99,6 +99,70 @@ Execute the extraction only when authorised by the content owner or applicable p
 
 The extracted third-party glossary is not included in the public portfolio unless redistribution permission is established.
 
+## Installation and Reproducibility
+
+### Prerequisites
+
+- Python 3.13 (validated in GitHub Actions)
+- Git
+- Internet connectivity for dependency installation
+
+### Clone the Repository
+
+    git clone https://github.com/shalom2012/kabbalah-glossary-extraction-engine.git
+
+    cd kabbalah-glossary-extraction-engine
+
+Repository access is required while it remains private.
+
+### Create a Virtual Environment
+
+    python -m venv .venv
+
+### Windows Environment Activation
+
+    .venv\Scripts\activate.bat
+
+### Install Dependencies
+
+    python -m pip install -r requirements-dev.txt
+
+### Execute Automated Tests
+
+    python -m pytest -v
+
+### Verified Test Baseline
+
+    7 passed in 0.68s
+
+This result was recorded during the first successful
+GitHub Actions execution on 28 December 2026.
+
+### Install the Chromium Browser
+
+    python -m playwright install chromium
+
+### Execute the Extraction Engine
+
+    python kabbalah_glossary_text_v5.py
+
+Full extraction requires appropriate authorization
+to access and copy the source material.
+
+### Generated Outputs
+
+- Consolidated PDF document
+- Individual source-page PDF documents
+- JSON audit report
+- Layout diagnostics
+- First-page screenshot
+
+## Technical Documentation
+
+- [System Architecture](docs/architecture.md)
+- [Automated Test Execution Report](docs/test-execution.md)
+- [Automated Test Suite](tests/test_glossary.py)
+- [Continuous Integration Workflow](.github/workflows/python-tests.yml)
 ## Future Development
 
 - Configurable extraction engine
