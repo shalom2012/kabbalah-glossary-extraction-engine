@@ -158,6 +158,47 @@ to access and copy the source material.
 - Layout diagnostics
 - First-page screenshot
 
+## Working Demonstration
+
+An offline demonstration using original synthetic
+Hebrew glossary content is included in this repository.
+
+### Demonstration Results
+
+- Synthetic source pages: 2
+- Glossary entries: 8
+- Generated PDF pages: 2
+- Successful DOM integrity comparisons: 2 of 2
+- Reconciled PDF source tags: 8
+- Empty pages removed: 0
+
+### Demonstration Resources
+
+- [View Generated PDF](samples/synthetic-glossary-demo.pdf)
+- [View JSON Audit Evidence](samples/demo-audit.json)
+- [View Demonstration Documentation](samples/README.md)
+- [View Python Demonstration Generator](generate_demo.py)
+
+### Reproduce the Demonstration
+
+After installing the project dependencies and Chromium,
+execute the following command from the repository root:
+
+    python generate_demo.py
+
+The demonstration operates independently of the
+original external glossary website.
+
+It exercises selected V5 document processing
+components using controlled synthetic content.
+
+## Development Methodology
+
+The project was developed using an AI-assisted
+engineering workflow involving requirements analysis,
+solution design, implementation, practical execution,
+troubleshooting, iterative refinement and verification.
+
 ## Technical Documentation
 
 - [System Architecture](docs/architecture.md)
